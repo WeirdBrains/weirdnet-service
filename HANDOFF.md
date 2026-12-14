@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-service](https://github.com/WeirdBrains/weirdnet-service), newest first.
 
+## 2026-12-14: weirdnet-net 0.9 (release 0.2.0)
+
+- What changed: weirdnet-net 0.8.2 → 0.9.0 and weirdnet-sync 0.8 → 0.9.0 (weirdnet-access stays 0.1.2); no code changes were needed. Commit: the one that adds this entry.
+- Checks run: `cargo fmt --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked --all-features` and `cargo test --locked`, against the published weirdnet-net 0.9.0.
+- Not tested: live networks and devices.
+- What's left and next: release v0.2.0 with the release tool from this commit once CI is green, then update the version on the Weirdnet site.
+
 ## 2026-11-25: released v0.1.0
 
 - What changed: the first release, [0.1.0 on crates.io](https://crates.io/crates/weirdnet-service/0.1.0),
