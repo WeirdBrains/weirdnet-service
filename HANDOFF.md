@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-service](https://github.com/WeirdBrains/weirdnet-service), newest first.
 
+## 2026-12-14: v0.2.0 released
+
+- What changed: released v0.2.0 with the release tool from [781b8f7](https://github.com/WeirdBrains/weirdnet-service/commit/781b8f734a70dea73ac5605e76fa7afa7862ff0a): release commit [7f36511](https://github.com/WeirdBrains/weirdnet-service/commit/7f36511690335e92e9d388177c1198562cc74585), tag [v0.2.0](https://github.com/WeirdBrains/weirdnet-service/releases/tag/v0.2.0), on [crates.io](https://crates.io/crates/weirdnet-service/0.2.0) and [docs.rs](https://docs.rs/weirdnet-service/0.2.0).
+- Checks run: the release tool checks before the commit; CI on the release commit passed (CI run 49360784138).
+- Not tested: live networks and devices.
+- What's left and next: nothing for this release; the Weirdnet site lists v0.2.0.
+
 ## 2026-12-14: weirdnet-net 0.9 (release 0.2.0)
 
 - What changed: weirdnet-net 0.8.2 → 0.9.0 and weirdnet-sync 0.8 → 0.9.0 (weirdnet-access stays 0.1.2); no code changes were needed. Commit: the one that adds this entry.
